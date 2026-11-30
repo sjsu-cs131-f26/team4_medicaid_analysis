@@ -1,0 +1,7 @@
+approach,run,input_rows,elapsed_seconds,elapsed_seconds (without runtime startup),output_rows,job_id
+0,Dataproc Serverless,1	23418753,143.7028,71.1759,4913,medicaid-pipeline-job-1794800677
+1,Dataproc Serverless,2	23418753,143.1988,76.21,4913,medicaid-pipeline-job-1794800881
+2,Dataproc Serverless,3	23418753,148.3456,76.2296,4913,medicaid-pipeline-job-1794801083
+3,Local Spark,1,23418753,166.4783,N/A,4913,N/A
+4,Local Spark,2,23418753,165.8163,N/A,4913,N/A
+5,Local Spark,3,23418753,166.9055,N/A,4913,N/A
